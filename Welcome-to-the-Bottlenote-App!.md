@@ -1,7 +1,7 @@
 # Bottlenote
 
 
-[Live on Heroku!](https://bottlenote.herokuapp.com/)
+[Live on Heroku!](https://bottlenote-app.herokuapp.com/)
 
 ## About
 Bottlenote is an Evernote clone created by Matilda Zhang. Users can demo the app via a demo user, create a new account to use the app, or download the app and run it locally.
